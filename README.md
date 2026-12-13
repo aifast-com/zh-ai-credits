@@ -4,7 +4,7 @@
 
 额度会变,本表每周复核;变动见 Telegram 频道。入口只通往公开频道,频道里再谈转化。
 
-我们每周复核,变动发在 Telegram 频道:[Free LLM API](https://t.me/+NIpC1LxUO6xjMTQ1)
+我们每周复核,变动发在 Telegram 频道:[免费 LLM API 额度](https://t.me/free_llm_zh)
 
 ## Free tiers
 
@@ -221,4 +221,4 @@ Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.
 - **The page says:** “Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite” / “API requests to gemini-2.5-pro automatically route to gemini-3.8-flash” / “gemini-2.5-flash-lite is not deprecated and remains available through the API” / “Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio” / “All API requests to gemini-4-argon will automatically route to gemini-4-carbon”
 - **Checked:** 2026-12-13
 
-更正与更新:[加入频道](https://t.me/+NIpC1LxUO6xjMTQ1)
+更正与更新:[加入频道](https://t.me/free_llm_zh)
