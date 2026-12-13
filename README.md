@@ -208,7 +208,7 @@
 
 - **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-13)
 - **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/billing-credits), checked 2026-12-13)
-- **Chutes:** No free tier at this time: you top up your account to get started. ([source](https://chutes.ai/pricing), checked 2026-12-10)
+- **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-13)
 - **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-13)
 
 ## 近期变动(来自官方 changelog)
