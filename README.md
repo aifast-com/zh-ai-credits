@@ -21,11 +21,11 @@
 ### Groq
 
 - **What you get:** 免费档 API 访问开放模型
-- **Limits:** Example, openai/gpt-oss-120b: 30 requests/min, 1K requests/day, 8K tokens/min, 200K tokens/day
+- **Limits:** Example, openai/gpt-oss-120b: 10 requests/min, 100 requests/day, 8K tokens/min, 200K tokens/day
 - **Card:** 升级付费 Developer 档需要;读到的页面在免费档不要求
 - **Phone:** 官方页面未写明
 - **Official:** [https://console.groq.com/docs/rate-limits](https://console.groq.com/docs/rate-limits)
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-15
 
 ### Cloudflare Workers AI
 
