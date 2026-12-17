@@ -150,6 +150,16 @@
 - **官方页面:** [https://www.assemblyai.com/pricing](https://www.assemblyai.com/pricing)
 - **核对日期:** 2026-12-13
 
+### Fireworks AI (serverless training promo)
+
+- **额度内容:** Serverless 训练 API 限时免费：Train Inkling 2 Small 与 GLM-5.3-Flash 至 1 月 7 日
+- **限制:** Billed per 1M tokens you prefill, sample and train; repeated prefixes bill 80% off
+- **信用卡:** 官方页面未写明
+- **手机号:** 官方页面未写明
+- **注意:** 横幅写 FREE THROUGH JANUARY 7、没写年份——用前再看定价页。
+- **官方页面:** [https://fireworks.ai/pricing](https://fireworks.ai/pricing)
+- **核对日期:** 2026-12-17
+
 ## 试用与一次性额度
 
 ### Cerebras
@@ -212,9 +222,13 @@
 ## 很多旧清单还列着,但已退役或 API 不再免费
 
 - **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-13)
-- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/billing-credits), checked 2026-12-13)
+- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-13)
 - **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-13)
 - **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-13)
+- **DeepSeek:** 无免费档：按 token 计费；错峰价是高峰价的一半（高峰时段 UTC 周一至周五 01:00 - 04:00 与 06:00 - 10:00）。 ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-17)
+- **xAI (Grok API):** 预付额度：余额低于 $10 时自动充值 $25；月结开票默认关闭；目前因监管要求，预付额度只能经 Guest Checkout 购买。 ([source](https://docs.grok.com/console/billing), checked 2026-12-17)
+- **Fireworks AI (serverless inference):** Serverless 按 token 计费，输入 $0.05 / 1M tokens 起；缓存输入半价或更低、无写入费；有月度消费上限与 Auto Reload。 ([source](https://fireworks.ai/pricing), checked 2026-12-17)
+- **DeepInfra:** 定价页未列免费档：按 token 计价，例 DeepSeek-V4.1-Flash-1017 $0.20、51% off（1024k 上下文）。 ([source](https://deepinfra.com/pricing), checked 2026-12-17)
 
 ## 近期变动(来自官方 changelog)
 
@@ -225,5 +239,21 @@ Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.
 - **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **页面原句:** “Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite” / “API requests to gemini-2.5-pro automatically route to gemini-3.8-flash” / “gemini-2.5-flash-lite is not deprecated and remains available through the API” / “Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio” / “All API requests to gemini-4-argon will automatically route to gemini-4-carbon”
 - **核对日期:** 2026-12-13
+
+### Gemini API：搜索接地默认每项目 1,500 次/天
+
+AI Studio rate-limits docs: grounding with Google Search on Gemini 3 and newer models is subject to a default limit of 1,500 requests per day (RPD) per project on the Gemini Developer API; spend tiers run from $10 to $200; RPD quotas reset at midnight Pacific time and limits apply per project, not per API key.
+
+- **官方页面:** [https://aistudio.google.com/docs/rate-limits](https://aistudio.google.com/docs/rate-limits)
+- **页面原句:** “Grounding with Google Search on Gemini 3 and newer models is subject to a default limit of 1,500 requests per day (RPD) per project on the Gemini Developer API” / “\| Tier 1 \| $10 \| \| Tier 2 \| $200 \| \| Tier 3 \| $200 \|” / “Requests per day (RPD) quotas reset at midnight Pacific time.” / “Rate limits are applied per project, not per API key.”
+- **核对日期:** 2026-12-17
+
+### Gemini Live 1（gemini-live-1）已在免费档 GA
+
+Gemini API changelog: Gemini Live 1 (gemini-live-1), the production real-time conversational audio and video model, is generally available on both the Free and Paid tiers, with 70+ languages and over 2,000 preset voices.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers.” / “70+ languages, and over 2,000 preset voices.” / “gemini-4-live remains active”
+- **核对日期:** 2026-12-17
 
 更正与更新:[加入频道](https://t.me/free_llm_zh)
