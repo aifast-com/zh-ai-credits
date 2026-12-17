@@ -21,7 +21,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** On the free tier your content is used to improve Google's products
 - **官方页面:** [https://aistudio.google.com/docs/pricing](https://aistudio.google.com/docs/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Groq
 
@@ -30,7 +30,7 @@
 - **信用卡:** 升级付费 Developer 档需要;读到的页面在免费档不要求
 - **手机号:** 官方页面未写明
 - **官方页面:** [https://console.groq.com/docs/rate-limits](https://console.groq.com/docs/rate-limits)
-- **核对日期:** 2026-12-15
+- **核对日期:** 2026-12-17
 
 ### Cloudflare Workers AI
 
@@ -40,7 +40,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Some models require a paid billing method
 - **官方页面:** [https://developers.cloudflare.com/workers-ai/platform/pricing/](https://developers.cloudflare.com/workers-ai/platform/pricing/)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### OpenRouter(:free 模型)
 
@@ -50,7 +50,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** A negative credit balance can block free models too
 - **官方页面:** [https://openrouter.ai/docs/api\_reference/limits](https://openrouter.ai/docs/api_reference/limits)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Z.ai
 
@@ -59,7 +59,7 @@
 - **信用卡:** 官方页面未写明
 - **手机号:** 官方页面未写明
 - **官方页面:** [https://docs.z.ai/guides/overview/pricing](https://docs.z.ai/guides/overview/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Cohere(试用 key)
 
@@ -69,7 +69,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Trial keys are not permitted for production or commercial use
 - **官方页面:** [https://docs.cohere.com/docs/rate-limits](https://docs.cohere.com/docs/rate-limits)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### NVIDIA NIM
 
@@ -79,7 +79,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** For prototyping
 - **官方页面:** [https://docs.api.nvidia.com/nim/docs/product](https://docs.api.nvidia.com/nim/docs/product)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Kilo Gateway(:free 模型)
 
@@ -89,7 +89,7 @@
 - **手机号:** 匿名使用免费模型不需要(无需账号)
 - **注意:** The free list changes; NVIDIA free endpoints are trial only, so send nothing personal or confidential
 - **官方页面:** [https://kilo.ai/docs/gateway/models-and-providers](https://kilo.ai/docs/gateway/models-and-providers)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Ollama(本地硬件)
 
@@ -98,7 +98,7 @@
 - **信用卡:** 不需要:在你的硬件上运行
 - **手机号:** 不需要:在你的硬件上运行
 - **官方页面:** [https://ollama.com/pricing](https://ollama.com/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### SambaNova Cloud
 
@@ -108,7 +108,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** All models are preview models for evaluation and experimentation, not production, and may be removed at short notice
 - **官方页面:** [https://docs.sambanova.ai/docs/en/models/rate-limits](https://docs.sambanova.ai/docs/en/models/rate-limits)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Vercel AI Gateway
 
@@ -118,7 +118,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Buying credits moves your team to the paid tier
 - **官方页面:** [https://vercel.com/docs/ai-gateway/pricing](https://vercel.com/docs/ai-gateway/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Voyage AI(embeddings 与 rerank)
 
@@ -128,7 +128,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Embeddings and reranking only, no chat models
 - **官方页面:** [https://docs.voyageai.com/docs/pricing](https://docs.voyageai.com/docs/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Modal
 
@@ -138,7 +138,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** You are auto-charged monthly for usage beyond the credits; set a spend budget
 - **官方页面:** [https://modal.com/pricing](https://modal.com/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### AssemblyAI(语音转文字)
 
@@ -148,7 +148,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Speech and audio models only, then pay-as-you-go
 - **官方页面:** [https://www.assemblyai.com/pricing](https://www.assemblyai.com/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Fireworks AI (serverless training promo)
 
@@ -169,7 +169,7 @@
 - **信用卡:** 需要:已验证的支付方式
 - **手机号:** 官方页面未写明
 - **官方页面:** [https://inference-docs.cerebras.ai/support/rate-limits](https://inference-docs.cerebras.ai/support/rate-limits)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Alibaba Cloud Model Studio
 
@@ -179,7 +179,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** When the quota runs out billing switches to pay-as-you-go unless you enable Free Quota Only (disabled by default); re-registering a new account does not grant a new quota
 - **官方页面:** [https://www.alibabacloud.com/help/en/model-studio/new-free-quota](https://www.alibabacloud.com/help/en/model-studio/new-free-quota)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### SiliconFlow
 
@@ -188,7 +188,7 @@
 - **信用卡:** 官方页面未写明
 - **手机号:** 官方页面未写明
 - **官方页面:** [https://www.siliconflow.com/pricing](https://www.siliconflow.com/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### AI21(Jamba 模型)
 
@@ -197,7 +197,7 @@
 - **信用卡:** 不需要
 - **手机号:** 官方页面未写明
 - **官方页面:** [https://www.ai21.com/pricing/](https://www.ai21.com/pricing/)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Deepgram(语音转文字、文字转语音)
 
@@ -207,7 +207,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Speech, voice agent and audio models only
 - **官方页面:** [https://deepgram.com/pricing](https://deepgram.com/pricing)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Google Cloud Free Trial
 
@@ -217,14 +217,14 @@
 - **手机号:** 官方页面未写明
 - **注意:** For sign-ups or upgrades on or after November 16, 2026 the $300 can't pay for Gemini platform (Vertex AI) services, and it never covers Gemini API costs in AI Studio. For free Gemini, use the AI Studio free tier instead.
 - **官方页面:** [https://docs.cloud.google.com/free/docs/free-cloud-features](https://docs.cloud.google.com/free/docs/free-cloud-features)
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ## 很多旧清单还列着,但已退役或 API 不再免费
 
-- **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-13)
-- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-13)
-- **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-13)
-- **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-13)
+- **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-17)
+- **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-17)
+- **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-17)
+- **Hugging Face Inference Providers:** Monthly credits for free users: None. Buy credits or upgrade to PRO. ([source](https://huggingface.co/docs/inference-providers/pricing), checked 2026-12-17)
 - **DeepSeek:** 无免费档：按 token 计费；错峰价是高峰价的一半（高峰时段 UTC 周一至周五 01:00 - 04:00 与 06:00 - 10:00）。 ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-17)
 - **xAI (Grok API):** 预付额度：余额低于 $10 时自动充值 $25；月结开票默认关闭；目前因监管要求，预付额度只能经 Guest Checkout 购买。 ([source](https://docs.grok.com/console/billing), checked 2026-12-17)
 - **Fireworks AI (serverless inference):** Serverless 按 token 计费，输入 $0.05 / 1M tokens 起；缓存输入半价或更低、无写入费；有月度消费上限与 Auto Reload。 ([source](https://fireworks.ai/pricing), checked 2026-12-17)
@@ -238,7 +238,7 @@ Google's Gemini API changelog: since December 1, 2026, API requests to gemini-2.
 
 - **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **页面原句:** “Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite” / “API requests to gemini-2.5-pro automatically route to gemini-3.8-flash” / “gemini-2.5-flash-lite is not deprecated and remains available through the API” / “Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio” / “All API requests to gemini-4-argon will automatically route to gemini-4-carbon”
-- **核对日期:** 2026-12-13
+- **核对日期:** 2026-12-17
 
 ### Gemini API：搜索接地默认每项目 1,500 次/天
 
@@ -254,6 +254,86 @@ Gemini API changelog: Gemini Live 1 (gemini-live-1), the production real-time co
 
 - **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **页面原句:** “Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers.” / “70+ languages, and over 2,000 preset voices.” / “gemini-4-live remains active”
+- **核对日期:** 2026-12-17
+
+### Gemini Live Duplex 1（v1beta）：全双工实时模型，免费档可用
+
+Gemini API changelog, December 16, 2026: Gemini Live Duplex 1 (gemini-live-duplex-1) is released on v1beta via the Live Interactions API (WebRTC and WebSocket only), on both the Free and Paid tiers with tiered concurrent-session caps. It listens, sees live 1 FPS camera or screen video, and speaks on one continuous full-duplex timeline.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session caps, not for always-on applications)” / “Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline” / “December 16, 2026 {\#12-16-2026}”
+- **核对日期:** 2026-12-17
+
+### Gemini Decision 2：零输出 token 的 yes/no 决策模型
+
+Gemini API changelog, December 15, 2026: Gemini Decision 2 (gemini-decision-2) is released alongside Gemini Decision 1 on the Decisions API (v1beta). It evaluates text, images, video, audio and PDFs with zero output tokens, returning yes/no (noul) probabilities across \[0, 1\] and score confidence.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision 2 evaluates text, images, video, audio, and PDFs with zero output tokens, returning yes/no (noul) probabilities across \[0, 1\] and score confidence that reflects how tightly predictions cluster around score” / “December 15, 2026 {\#12-15-2026}”
+- **核对日期:** 2026-12-17
+
+### Lyria 4 is GA: paid tier only, $0.10 per request, 48 kHz stereo
+
+Gemini API changelog, December 15, 2026: Lyria 4 (lyria-4) is generally available on the paid tier only (no free tier) at $0.10 per request, including each edit turn. It generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes); every output embeds SynthID audio watermarking and provenance metadata.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn” / “Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: \* Instrumental audio references: Condition new songs” / “lyria-3.5 and lyria-3-clip-preview remain available (including for image-to-music and 30-second clips)” / “December 15, 2026 {\#12-15-2026}” / “Lyria 4 (lyria-4) generally available (GA): Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn”
+- **核对日期:** 2026-12-17
+
+### Gemini Transcribe 1：8 小时音频、8 说话人分离、便宜 37%
+
+Gemini API changelog, December 10, 2026: Gemini Transcribe 1 (gemini-transcribe-1) is a drop-in upgrade from gemini-3.5-transcribe on the Interactions API and generateContent. It supports up to 8 hours of audio with word-level timestamps, 8-speaker diarization (up to 15 minutes), a 1,000-term custom vocabulary and up to 93 languages; paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min).
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe. Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing” / “Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min)” / “December 10, 2026 {\#12-10-2026}”
+- **核对日期:** 2026-12-17
+
+### Gemini Transcribe Live 1：Live API 电话线路转写
+
+Gemini API changelog, December 10, 2026: Gemini Transcribe Live 1 (gemini-transcribe-live-1) is a drop-in upgrade from gemini-3.5-transcribe-live on the Gemini Live API, with improved 8 kHz and 16 kHz telephony accuracy, a 1,000-term custom vocabulary, 88 languages and sessions up to 10 minutes.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-in upgrade from gemini-3.5-transcribe-live. Delivers lower turn-taking latency, improved 8 kHz (audio/pcm;rate=8000) and 16 kHz (audio/pcm;rate=16000) telephony and noisy-environment accuracy, 1,000-term custom vocabulary, 88 languages, and Smart transcription with multi-turn voice editing across sessions up to 10 minutes” / “December 10, 2026 {\#12-10-2026}”
+- **核对日期:** 2026-12-17
+
+### Gemini 4 缓存重新计价：2027 年 1 月 12 起写缓存 1.25 倍
+
+Gemini API changelog, December 11, 2026: starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate; in exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x).
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x)” / “December 11, 2026 {\#12-11-2026}”
+- **核对日期:** 2026-12-17
+
+### Gemini 4 Carbon/Argon 标准价：介绍期价 2026 年 11 月 30 结束
+
+Gemini API changelog, December 1, 2026: the introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens) and $0.20 per 1M cached input tokens.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates” / “Gemini 4 Argon deprecation: gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API requests to gemini-4-argon will automatically route to gemini-4-carbon at Gemini 4 Carbon rates” / “December 1, 2026 {\#12-01-2026}”
+- **核对日期:** 2026-12-17
+
+### gemini-omni-1.1-flash 弃用：请求路由到 1.2
+
+Gemini API changelog, December 10, 2026: gemini-omni-1.1-flash is deprecated and no longer selectable in Google AI Studio; from December 10, 2026 API requests to it route to gemini-omni-1.2-flash at Gemini Omni 1.2 Flash rates.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “gemini-omni-1.1-flash is deprecated and is no longer available to select in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash at Gemini Omni 1.2 Flash rates” / “December 10, 2026 {\#12-10-2026}”
+- **核对日期:** 2026-12-17
+
+### Gemini 4 持久隐式缓存（SSD）：最长 12 小时
+
+Gemini API changelog, December 4, 2026: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching” / “December 4, 2026 {\#12-04-2026}”
+- **核对日期:** 2026-12-17
+
+### 会话中改系统指令（公测，v1beta）
+
+Gemini API changelog, December 3, 2026: the Interactions API supports mid-conversation system instructions in public preview via system\_input steps (v1beta) — send new system instructions or update function tools (added\_tools / removed\_tools) mid-conversation without invalidating the prompt cache. Works with Gemini 4 models (gemini-4-carbon, gemini-4-neon, gemini-4-hydrogen).
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “The Interactions API now supports system\_input steps (v1beta). Send new system instructions or update function tools (added\_tools and removed\_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API” / “December 3, 2026 {\#12-03-2026}”
 - **核对日期:** 2026-12-17
 
 更正与更新:[加入频道](https://t.me/free_llm_zh)
