@@ -84,12 +84,12 @@
 ### Kilo Gateway(:free 模型)
 
 - **额度内容:** 部分模型免费,无需账号即可用
-- **限制:** Anonymous: 200 requests per hour per IP
+- **限制:** Anonymous: 100 requests per hour per IP
 - **信用卡:** 匿名使用免费模型不需要(无需账号)
 - **手机号:** 匿名使用免费模型不需要(无需账号)
 - **注意:** The free list changes; NVIDIA free endpoints are trial only, so send nothing personal or confidential
 - **官方页面:** [https://kilo.ai/docs/gateway/models-and-providers](https://kilo.ai/docs/gateway/models-and-providers)
-- **核对日期:** 2026-12-17
+- **核对日期:** 2026-12-18
 
 ### Ollama(本地硬件)
 
