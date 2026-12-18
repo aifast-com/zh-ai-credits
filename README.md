@@ -84,7 +84,7 @@
 ### Kilo Gateway(:free 模型)
 
 - **额度内容:** 部分模型免费,无需账号即可用
-- **限制:** Anonymous: 100 requests per hour per IP
+- **限制:** Free model rate limits: per account when signed in, per IP address when anonymous
 - **信用卡:** 匿名使用免费模型不需要(无需账号)
 - **手机号:** 匿名使用免费模型不需要(无需账号)
 - **注意:** The free list changes; NVIDIA free endpoints are trial only, so send nothing personal or confidential
