@@ -336,4 +336,36 @@ Gemini API changelog, December 3, 2026: the Interactions API supports mid-conver
 - **页面原句:** “The Interactions API now supports system\_input steps (v1beta). Send new system instructions or update function tools (added\_tools and removed\_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API” / “December 3, 2026 {\#12-03-2026}”
 - **核对日期:** 2026-12-17
 
+### Gemini Helium 转正（GA），免费档也有
+
+Gemini API 更新日志 2026-12-18：Gemini Helium（gemini-helium）接替 gemini-4-hydrogen，在 AI Studio 与 Gemini API（Interactions API 和 generateContent）的免费与付费档同时开放 GA；统一 1M token 上下文窗口，每请求默认 64K token，五档思考等级（minimal、low、medium、high 默认、xhigh）。
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent). Succeeding gemini-4-hydrogen” / “unified 1M-token context window (with a 64K-token per-request default), five configurable thinking levels (minimal for near-off thinking, low, medium, high default, and xhigh)” / “December 18, 2026 {\#12-18-2026}”
+- **核对日期:** 2026-12-18
+
+### 视频处理新增 "auto" 模式
+
+Gemini API 更新日志 2026-12-18：generateContent 新增视频处理模式 "auto"（media\_processing="AUTO"），由服务端决定短视频走静态处理、长视频走代理式处理，客户端不用再按时长判断；受支持的 Google GenAI SDK 在 gemini-helium 上默认 "auto"。
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Added "auto" (media\_processing="AUTO" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing without client-side duration checks” / “Supported Google GenAI SDK versions default to "auto" on gemini-helium” / “default "auto" video processing, and streamlined default PDF page-image extraction (page\_image only by default” / “December 18, 2026 {\#12-18-2026}”
+- **核对日期:** 2026-12-18
+
+### Live Interactions API 支持 WebRTC 与 WebSocket
+
+Gemini API 更新日志 2026-12-16：Live Interactions API 新增实时 WebRTC（/v1beta/interactions/{id}:webrtc）与 WebSocket（wss://generativelanguage.googleapis.com/v1beta/interactions/live）推流，配交互级临时 auth\_tokens，@google/genai 提供 InteractionWebRTCTransport。
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped ephemeral auth\_tokens and InteractionWebRTCTransport in @google/genai” / “Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session caps, not for always-on applications). Listens, sees live 1 FPS camera or screen video, thinks asynchronously, and speaks on one continuous full-duplex timeline” / “December 16, 2026 {\#12-16-2026}”
+- **核对日期:** 2026-12-18
+
+### AI Studio 上线 Managed Agents 仪表盘
+
+Gemini API 更新日志 2026-12-08：Google AI Studio 上线 Managed Agents Dashboard（Observe \> Agents），按 Google Cloud 项目观测、配置、触发和调试 API 部署的 Gemini Managed Agents——查看多轮 Interactions（工具调用与 token 用量）、就地改配置、管理 Cron 与 Webhook 触发器、浏览 /workspace 文件、核对出站白名单与绑定凭证。
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Launched the Managed Agents Dashboard (Observe \> Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project” / “Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & credentials” / “December 8, 2026 {\#12-08-2026}”
+- **核对日期:** 2026-12-18
+
 更正与更新:[加入频道](https://t.me/free_llm_zh)
