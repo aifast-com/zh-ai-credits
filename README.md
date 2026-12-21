@@ -230,7 +230,7 @@
 - **Fireworks AI (serverless inference):** Serverless 按 token 计费，输入 $0.05 / 1M tokens 起；缓存输入半价或更低、无写入费；有月度消费上限与 Auto Reload。 ([source](https://fireworks.ai/pricing), checked 2026-12-17)
 - **DeepInfra:** 定价页未列免费档：按 token 计价，例 DeepSeek-V4.1-Flash-1017 $0.20、51% off（1024k 上下文）。 ([source](https://deepinfra.com/pricing), checked 2026-12-17)
 
-## 近期变动(来自官方 changelog)
+## 近期变动（来自官方更新日志）
 
 ### Gemini API:旧模型名现在路由到新模型
 
