@@ -9,7 +9,7 @@
 - 下表每条都在厂商官方页上读过原文,写明额度、限制、是否要信用卡或手机号、核对日期;读不到的写「未写明」,不猜。
 - 每周复核一次;变动发在 Telegram 频道,更正以频道为准。
 
-我们每周复核,变动发在 Telegram 频道:[免费 LLM API 额度](https://t.me/free_llm_zh)
+我们每周复核,变动发在 Telegram 频道:[免费 LLM API 额度](https://t.me/+fkGbkRd-ysw2MmJl)
 
 ## 免费档位
 
@@ -368,4 +368,4 @@ Gemini API 更新日志 2026-12-08：Google AI Studio 上线 Managed Agents Dash
 - **页面原句:** “Launched the Managed Agents Dashboard (Observe \> Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project” / “Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & credentials” / “December 8, 2026 {\#12-08-2026}”
 - **核对日期:** 2026-12-18
 
-更正与更新:[加入频道](https://t.me/free_llm_zh)
+更正与更新:[加入频道](https://t.me/+fkGbkRd-ysw2MmJl)
