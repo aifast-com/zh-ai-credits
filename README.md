@@ -309,8 +309,8 @@ Gemini API changelog, December 11, 2026: starting January 12, 2027, cache writes
 Gemini API changelog, December 1, 2026: the introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens) and $0.20 per 1M cached input tokens.
 
 - **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
-- **页面原句:** “The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates” / “Gemini 4 Argon deprecation: gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API requests to gemini-4-argon will automatically route to gemini-4-carbon at Gemini 4 Carbon rates” / “December 1, 2026 {\#12-01-2026}”
-- **核对日期:** 2026-12-17
+- **页面原句:** “The introductory pricing period for Gemini Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates” / “Gemini 4 Argon deprecation: gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini Carbon rates.” / “December 1, 2026 {\#12-01-2026}”
+- **核对日期:** 2026-12-23
 
 ### gemini-omni-1.1-flash 弃用：请求路由到 1.2
 
@@ -367,5 +367,53 @@ Gemini API 更新日志 2026-12-08：Google AI Studio 上线 Managed Agents Dash
 - **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **页面原句:** “Launched the Managed Agents Dashboard (Observe \> Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project” / “Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & credentials” / “December 8, 2026 {\#12-08-2026}”
 - **核对日期:** 2026-12-18
+
+### Gemini Nano Banana 3 GA（付费档，最高 8K）
+
+Gemini API changelog, December 8, 2026: Gemini Nano Banana 3 (gemini-nano-banana-3) is GA on the paid tier (no free tier) for image generation and editing — native alpha transparency, layer decomposition into 3 to 6 full-canvas raster PNG layers, object segmentation, up to 8K output, and layered SVG generation; gemini-nano-banana-2.1 remains available with no announced shutdown date.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA): Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent.” / “Layer decomposition: Split an image into 3 to 6 full-canvas raster PNG layers in one call.” / “gemini-nano-banana-2.1 remains available with no announced shutdown date.” / “December 8, 2026”
+- **核对日期:** 2026-12-23
+
+### gemini-4-argon 弃用：请求改路由 gemini-4-carbon
+
+Gemini API changelog, December 15, 2026: gemini-4-argon is deprecated and no longer selectable in Google AI Studio; effective December 15, 2026 API requests from existing projects route to gemini-4-carbon at Gemini Carbon rates, and new projects cannot call it — update the model string to gemini-4-carbon or use gemini-4-neon for faster responses.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “gemini-4-argon is deprecated and is no longer available to select in Google AI Studio.” / “Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini Carbon rates.” / “New projects cannot call gemini-4-argon.” / “December 15, 2026”
+- **核对日期:** 2026-12-23
+
+### Lyria RealTime 已停：12-15 起实时流式音乐没了
+
+Gemini API changelog: lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down December 15, 2026 — API requests do not automatically reroute, Live Music sessions fail with WebSocket close errors, REST calls return HTTP 4xx, and live.music.connect no longer works; there is no drop-in real-time streaming replacement (non-real-time: lyria-4, lyria-3.5, lyria-3-clip-preview).
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down.” / “The lyria-realtime-exp model is no longer available in the Gemini API or Google AI Studio, and the API doesn't automatically reroute requests.” / “There is no drop-in real-time streaming replacement.” / “December 15, 2026” / “For non-real-time music generation, use lyria-4, lyria-3.5, or lyria-3-clip-preview.”
+- **核对日期:** 2026-12-23
+
+### Gemini 4 缓存新价：2027-01-12 起写缓存 1.25x
+
+Gemini API changelog, December 11, 2026: starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate, while prompt caching gains a default minimum 5-minute TTL for the 95% read discount (0.05x); projects can opt out ahead of time.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.” / “prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x).” / “December 11, 2026”
+- **核对日期:** 2026-12-23
+
+### Gemini 4 Live：单端点对话+深度推理，TTF 快 3 倍
+
+Gemini API changelog, December 2, 2026: Gemini 4 Live (gemini-4-live) on the Gemini Live API unifies fast default dialogue and deeper background reasoning on one endpoint — omit thinking\_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live; set LOW/MEDIUM/HIGH for multi-step reasoning and asynchronous tool use; adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video and send\_context\_update; token pricing matches Gemini 3.8 Live.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint.” / “Omit thinking\_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live.” / “custom voice replication for Tier 3 projects” / “Token pricing matches Gemini 3.8 Live, with higher paid-tier rate limits.” / “December 2, 2026” / “the extended voice library (over 2,000 preset voices)”
+- **核对日期:** 2026-12-23
+
+### Gemini 4 Live Translate：70+ 语种实时语音互译
+
+Gemini API changelog, December 2, 2026: Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API does real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs); initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds, with speaker voice matching kept as the default.
+
+- **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
+- **页面原句:** “Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs).” / “Initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds.” / “keeping instant voice replication (speaker voice matching) as the default” / “December 2, 2026”
+- **核对日期:** 2026-12-23
 
 更正与更新:[加入频道](https://t.me/+fkGbkRd-ysw2MmJl)
