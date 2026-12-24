@@ -118,7 +118,7 @@
 - **手机号:** 官方页面未写明
 - **注意:** Buying credits moves your team to the paid tier
 - **官方页面:** [https://vercel.com/docs/ai-gateway/pricing](https://vercel.com/docs/ai-gateway/pricing)
-- **核对日期:** 2026-12-17
+- **核对日期:** 2026-12-24
 
 ### Voyage AI(embeddings 与 rerank)
 
@@ -228,7 +228,7 @@
 - **DeepSeek:** 无免费档：按 token 计费；错峰价是高峰价的一半（高峰时段 UTC 周一至周五 01:00 - 04:00 与 06:00 - 10:00）。 ([source](https://api-docs.deepseek.com/quick_start/pricing), checked 2026-12-17)
 - **xAI (Grok API):** 预付额度：余额低于 $10 时自动充值 $25；月结开票默认关闭；目前因监管要求，预付额度只能经 Guest Checkout 购买。 ([source](https://docs.grok.com/console/billing), checked 2026-12-17)
 - **Fireworks AI (serverless inference):** Serverless 按 token 计费，输入 $0.05 / 1M tokens 起；缓存输入半价或更低、无写入费；有月度消费上限与 Auto Reload。 ([source](https://fireworks.ai/pricing), checked 2026-12-17)
-- **DeepInfra:** 定价页未列免费档：按 token 计价，例 DeepSeek-V4.1-Flash-1017 $0.20、51% off（1024k 上下文）。 ([source](https://deepinfra.com/pricing), checked 2026-12-17)
+- **DeepInfra:** 定价页未列免费档：按 token 计价，例 DeepSeek-V4.1-Flash-1017 输入每百万 token $0.098（1024k 上下文）。 ([source](https://deepinfra.com/pricing), checked 2026-12-24)
 
 ## 近期变动（来自官方更新日志）
 
@@ -415,21 +415,5 @@ Gemini API changelog, December 2, 2026: Gemini 4 Live Translate (gemini-4-live-t
 - **官方页面:** [https://aistudio.google.com/docs/changelog](https://aistudio.google.com/docs/changelog)
 - **页面原句:** “Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs).” / “Initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds.” / “keeping instant voice replication (speaker voice matching) as the default” / “December 2, 2026”
 - **核对日期:** 2026-12-23
-
-### Z.ai：GLM-5.4 / GLM-5.3 每百万 token $1.4 输入、$4.4 输出
-
-Z.ai 定价页：GLM-5.4 与 GLM-5.3 均为每 1M token 输入 $1.4、缓存输入 $0.26、输出 $4.4（缓存存储限时免费）；GLM-5.3-Flash 为 $0.15 / $0.03 / $0.50；内置 Web Search 工具 $0.01 / 次；GLM-Image 每图 $0.015。
-
-- **官方页面:** [https://docs.z.ai/guides/overview/pricing](https://docs.z.ai/guides/overview/pricing)
-- **页面原句:** “GLM-5.4 $1.4 $0.26 Limited-time Free $4.4” / “GLM-5.3-Flash $0.15 $0.03 Limited-time Free $0.50” / “Web Search $0.01 / use” / “GLM-Image $0.015” / “GLM-4.7-Flash Free Free Free Free” / “GLM-4.5-Flash Free Free Free Free” / “GLM-4.6V-Flash Free Free Free Free” / “Prices per 1M tokens.”
-- **核对日期:** 2026-12-24
-
-### Z.ai：GLM-4.7-FlashX 每百万 token 输入 $0.07
-
-Z.ai 定价页「Other Pricing」：GLM-4.7-FlashX 每 1M token 输入 $0.07、缓存输入 $0.01、输出 $0.4（缓存存储限时免费）；GLM-4.5-Air 为 $0.2 / $0.03 / $1.1；GLM-4-32B-0414-128K 输入输出均 $0.1。
-
-- **官方页面:** [https://docs.z.ai/guides/overview/pricing](https://docs.z.ai/guides/overview/pricing)
-- **页面原句:** “GLM-4.7-FlashX $0.07 $0.01 Limited-time Free $0.4” / “GLM-4.5-Air $0.2 $0.03 Limited-time Free $1.1” / “GLM-4-32B-0414-128K $0.1 - - $0.1” / “Prices per 1M tokens.”
-- **核对日期:** 2026-12-24
 
 更正与更新:[加入频道](https://t.me/+fkGbkRd-ysw2MmJl)
