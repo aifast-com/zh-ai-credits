@@ -100,16 +100,6 @@
 - **官方页面:** [https://ollama.com/pricing](https://ollama.com/pricing)
 - **核对日期:** 2026-12-17
 
-### SambaNova Cloud
-
-- **额度内容:** 未绑支付方式的账号有免费档
-- **限制:** Example, gpt-oss-120b: 20 requests/min, 20 requests/day, 200000 tokens/day
-- **信用卡:** 不需要:未绑支付方式时免费档即生效
-- **手机号:** 官方页面未写明
-- **注意:** All models are preview models for evaluation and experimentation, not production, and may be removed at short notice
-- **官方页面:** [https://docs.sambanova.ai/docs/en/models/rate-limits](https://docs.sambanova.ai/docs/en/models/rate-limits)
-- **核对日期:** 2026-12-17
-
 ### Vercel AI Gateway
 
 - **额度内容:** 免费档每月含 $5 AI Gateway 额度
@@ -221,6 +211,7 @@
 
 ## 很多旧清单还列着,但已退役或 API 不再免费
 
+- **SambaNova Cloud:** 官方文档仍写未绑支付方式的账号有免费档；但一份公开免费 API 清单的维护者报告（Dec 22, 2026），无卡新账号调用两个模型都返回 402（PAYMENT\_METHOD\_REQUIRED）。我们自己没有测过，因此不再把它列为免费档。 ([source](https://docs.sambanova.ai/docs/en/models/rate-limits), checked 2026-12-24)
 - **Mistral:** Free mode has no API usage. You can create API keys, but model requests fail until you enable pay-as-you-go with prepaid credits or move to a plan that includes API usage: Pro or Team. ([source](https://docs.mistral.ai/admin/billing-usage/usage-limits), checked 2026-12-17)
 - **Together AI:** No free trial: a minimum $15 credit purchase is required. ([source](https://docs.together.ai/docs/administration/credits), checked 2026-12-17)
 - **Chutes:** Prepaid balance: add credits in Billing and pay per request; no free tier listed. ([source](https://chutes.ai/pricing), checked 2026-12-17)
